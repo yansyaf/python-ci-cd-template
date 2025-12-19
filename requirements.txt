@@ -1,0 +1,13 @@
+# Project dependencies
+# Add your Python package requirements here
+# Example:
+# numpy==1.24.3
+# pandas==2.0.1
+# requests==2.31.0
+
+# For testing (optional)
+# coverage==7.3.2
+# pytest==7.4.2
+
+# For linting (used in CI/CD)
+# pylint==3.0.0
